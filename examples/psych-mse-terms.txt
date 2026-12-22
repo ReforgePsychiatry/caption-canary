@@ -1,0 +1,10 @@
+# Expected vocabulary for an MSE / psychopharm lecture
+perseveration
+benztropine
+derealization
+depersonalization
+antipsychotic
+escitalopram
+trazodone
+seroquel
+baseline
